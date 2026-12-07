@@ -1,7 +1,7 @@
 # State Handoff
 
-- **Current Phase**: Phase 5 — Playtest & Polish (Complete; waiting for Phase Gate approval)
-- **Last Done**: Completed Three.js perf/dispose audit (0 render-loop allocations, 27 draw calls) and live browser QA smoke test; fixed `requestPointerLock` promise rejection; logged `docs/playtests/2026-12-07.md`.
-- **Next Step**: Phase 6 — Prototype Release (production build, README, known issues, merge/ready for `.fbx` drop-in).
+- **Current Phase**: Phase 6 — Prototype Release (Complete)
+- **Last Done**: Updated `README.md` (controls, `.fbx` drop-in guide, build/deploy, known issues), verified final `test` (10/10), `lint`, `format:check`, and `build`, merged `dev` into `main`.
+- **Next Step**: Drop `.fbx` models into `public/assets/` (`player.fbx`, `mannequin.fbx`, `key.fbx`) or run `npm run dev` to playtest.
 - **Blockers**: None.
 - **Open Questions**: None.
