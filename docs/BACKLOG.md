@@ -10,4 +10,4 @@
 | T-006 | Collectibles (3 Keys), Exit Gate & Win/Lose loop | `gameplay-programmer` | `src/entities/worldProps.ts`, `src/scenes/gameScene.ts`, `tests/progression.test.ts` | 3 keys unlock exit; exit=Win, 0 HP=Lose | `done` |
 | T-007 | HTML/CSS HUD, Start/Pause/GameOver menus & debug toggle | `ui-programmer` | `src/ui/hud.ts`, `src/ui/menus.ts`, `src/main.ts`, `index.html` | All state transitions work, HUD reflects HP/stamina/keys | `done` |
 | T-008 | WebAudio procedural horror SFX & ambience | `audio-designer` | `src/systems/audioSystem.ts`, `src/scenes/gameScene.ts` | Ambience, click, footsteps, mannequin scrape, win/lose stings | `done` |
-| T-009 | Vertical slice QA playtest & Three.js perf audit | `qa-tester`, `perf-analyst` | `docs/playtests/*` | 60 FPS desktop, <200 draw calls, zero leaks on restart | `todo` |
+| T-009 | Vertical slice QA playtest & Three.js perf audit | `qa-tester`, `perf-analyst` | `docs/playtests/*` | 60 FPS desktop, <200 draw calls, zero leaks on restart | `done` |

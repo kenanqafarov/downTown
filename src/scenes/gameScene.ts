@@ -268,6 +268,7 @@ export class GameScene {
     this.floorMat.dispose();
     this.wallGeo.dispose();
     this.wallMat.dispose();
+    this.wallMeshes.dispose();
     disposeGrayboxResources();
     this.renderer.dispose();
     this.renderer.domElement.remove();

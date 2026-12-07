@@ -34,7 +34,11 @@ const menu = new MenuOverlay(app, () => {
     gameScene.resetRun();
   }
   if (stateMachine.transition('Play')) {
-    gameScene.renderer.domElement.requestPointerLock?.();
+    const lockResult = gameScene.renderer.domElement.requestPointerLock?.() as
+      Promise<void> | undefined;
+    void Promise.resolve(lockResult).catch(() => {
+      // Pointer lock may be rejected in headless or iframe contexts
+    });
   }
 });
 
