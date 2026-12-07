@@ -1,7 +1,7 @@
 # State Handoff
 
-- **Current Phase**: Phase 2 — Scaffold (Complete; waiting for Phase Gate approval)
-- **Last Done**: Created studio structure (`CLAUDE.md`, 17 agents, 12 skills, `docs/`), scaffolded Vite + TS + Three.js rotating cube + FPS overlay, passed `test` (3/3), `lint`, `format:check`, `build`, committed `chore: studio scaffold`.
-- **Next Step**: Phase 3 — Pre-production (`GDD.md` v0, `ARCHITECTURE.md` v0, first milestone backlog).
+- **Current Phase**: Phase 6 — Prototype Release (Complete)
+- **Last Done**: Updated `README.md` (controls, `.fbx` drop-in guide, build/deploy, known issues), verified final `test` (10/10), `lint`, `format:check`, and `build`, merged `dev` into `main`.
+- **Next Step**: Drop `.fbx` models into `public/assets/` (`player.fbx`, `mannequin.fbx`, `key.fbx`) or run `npm run dev` to playtest.
 - **Blockers**: None.
-- **Open Questions**: None (user will supply `.fbx` models later).
+- **Open Questions**: None.
