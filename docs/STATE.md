@@ -1,7 +1,7 @@
 # State Handoff
 
-- **Current Phase**: Phase 2 — Scaffold (Complete; waiting for Phase Gate approval)
-- **Last Done**: Created studio structure (`CLAUDE.md`, 17 agents, 12 skills, `docs/`), scaffolded Vite + TS + Three.js rotating cube + FPS overlay, passed `test` (3/3), `lint`, `format:check`, `build`, committed `chore: studio scaffold`.
-- **Next Step**: Phase 3 — Pre-production (`GDD.md` v0, `ARCHITECTURE.md` v0, first milestone backlog).
+- **Current Phase**: Phase 3 — Pre-production (Complete; waiting for Phase Gate approval)
+- **Last Done**: Authored `docs/GDD.md` v0, `docs/ARCHITECTURE.md` v0, and Milestone 1 backlog (`T-002`..`T-009`) in `docs/BACKLOG.md`.
+- **Next Step**: Phase 4 — Prototype Sprint 1 (`T-002`: Tuning config, graybox factory & AABB collision).
 - **Blockers**: None.
-- **Open Questions**: None (user will supply `.fbx` models later).
+- **Open Questions**: None (graybox placeholders first; `.fbx` drop-in contract ready).
