@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10acee5a97ec40c4393d77806dd5a590, type: 3}
+  m_Name: Weather_Fog
+  m_EditorClassIdentifier: Assembly-CSharp::UltraRealism.Weather.WeatherProfileSO
+  state: 0
+  fogDensity: 0.042
+  fogColor: {r: 0.239, g: 0.322, b: 0.376, a: 1}
+  exposureBias: 0.2
+  wetness: 0.65
+  rainIntensity: 0
+  snowAmount: 0
+  snowIntensity: 0.85
+  surfaceFrictionScale: 0.7
+  windStrength: 0.25

@@ -1,0 +1,271 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4011749504176031844
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2315058602538607400}
+  - component: {fileID: 6178403037369477672}
+  - component: {fileID: 6121242292421358395}
+  - component: {fileID: 4792559614890159745}
+  - component: {fileID: 3350009444441749384}
+  m_Layer: 0
+  m_Name: aman
+  m_TagString: Player
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2315058602538607400
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4011749504176031844}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 83074571469021540}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!143 &6178403037369477672
+CharacterController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4011749504176031844}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Height: 1.74
+  m_Radius: 0.28
+  m_SlopeLimit: 45
+  m_StepOffset: 0.3
+  m_SkinWidth: 0.08
+  m_MinMoveDistance: 0.001
+  m_Center: {x: 0, y: 0.88, z: 0}
+--- !u!95 &6121242292421358395
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4011749504176031844}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: b7471585ff792e84b9415b3c83085f2c, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &4792559614890159745
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4011749504176031844}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85bb160ff98e4894db4676195d62c289, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DistopiaGames.Stillness.PlayerController
+  walkSpeed: 4.2
+  sprintSpeed: 7
+  gravity: -18
+  turnSpeed: 12
+  movingThreshold: 0.1
+  maxHealth: 100
+  maxStamina: 100
+  staminaDrainPerSec: 28
+  staminaRegenPerSec: 18
+  invulnDuration: 1.2
+  cameraTransform: {fileID: 0}
+  animator: {fileID: 0}
+--- !u!114 &3350009444441749384
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4011749504176031844}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c55fd425ecb319458593f6cd23d45bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DistopiaGames.Stillness.FlashlightController
+  spotLight: {fileID: 0}
+  maxBattery: 100
+  drainPerSec: 1.6
+  baseIntensity: 8
+--- !u!1001 &481210732369282703
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2315058602538607400}
+    m_Modifications:
+    - target: {fileID: -8886301839842697513, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_UpdateWhenOffscreen
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8151801
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.8151801
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.8151801
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.09118438
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8421773871353974077, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_UpdateWhenOffscreen
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8379253587731805635, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_UpdateWhenOffscreen
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7823293702887809713, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_UpdateWhenOffscreen
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -6611832017373008749, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_UpdateWhenOffscreen
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -5818552881086314943, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_UpdateWhenOffscreen
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -3338134403700605823, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_UpdateWhenOffscreen
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -3156983879184987232, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_UpdateWhenOffscreen
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -2391720768005261532, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_UpdateWhenOffscreen
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_Name
+      value: Visual_Aman
+      objectReference: {fileID: 0}
+    - target: {fileID: 3211037925421324405, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_UpdateWhenOffscreen
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3245454150414979290, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_UpdateWhenOffscreen
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7315875328495769843, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      propertyPath: m_UpdateWhenOffscreen
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6133628630663246411}
+  m_SourcePrefab: {fileID: 100100000, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+--- !u!4 &83074571469021540 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+  m_PrefabInstance: {fileID: 481210732369282703}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &751242751663094750 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 7f60843ed938c304289a64bf0856dbd8, type: 3}
+  m_PrefabInstance: {fileID: 481210732369282703}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6133628630663246411
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 751242751663094750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1fb0c2c3ed8d734db93d3a4fe2b48aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DistopiaGames.Stillness.ProceduralCharacterAnimator
+  player: {fileID: 0}
+  walkReferenceSpeed: 4.2
+  runReferenceSpeed: 7
+  blendSpeed: 10

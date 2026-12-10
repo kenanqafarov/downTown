@@ -1,0 +1,618 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 46800)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 6548)
+VBCSCompiler prewarm took 72.87 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.7f1 (b22767f04f04) revision 11675495'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 32117 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-09T00:16:29Z
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User" at "2026-12-09T00:16:29.5500103Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 36256, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              8013a833a1874d55b41a904bb33c5330
+  Correlation Id:          b4e273e8c028ec6823aad83c264ac2f9
+  External correlation Id: 7819961938781474996
+  Machine Id:              2+k+zML8Fh6eJu89SvcdwSeOjB4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-User" (connect: 0.00s, validation: 0.00s, handshake: 0.11s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User-notifications" at "2026-12-09T00:16:29.6583202Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9UNN-XCQ3-T684-C3HG-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 18968558432090-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9UNN-XCQ3-T684-C3HG-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 18968558432090-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Module] Licensing Background thread has ended after 0.12s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+c:\Users\User\Desktop\downTown\unity_hdrp_test
+-executeMethod
+UltraRealism.Editor.HDRP_TestSetupAndCapture.RunBatch
+-logFile
+c:\Users\User\Desktop\downTown\unity_hdrp_test\hdrp_render2.log
+Successfully changed project path to: c:\Users\User\Desktop\downTown\unity_hdrp_test
+C:/Users/User/Desktop/downTown/unity_hdrp_test
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [42728]  Target information:
+
+Player connection [42728]  * "[IP] 172.20.128.1 [Port] 55505 [Flags] 2 [Guid] 1846175116 [EditorId] 1846175116 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-CCR9CQJ) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [42728]  * "[IP] 192.168.1.11 [Port] 55505 [Flags] 2 [Guid] 1846175116 [EditorId] 1846175116 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-CCR9CQJ) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [42728] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [42728] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-40500" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9UNN-XCQ3-T684-C3HG-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 18968558432090-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Library Redirect Path: Library/
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/User/Desktop/downTown/unity_hdrp_testUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.7f1 (b22767f04f04)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/User/Desktop/downTown/unity_hdrp_test/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        Intel(R) Arc(TM) Graphics (ID=0x7d55)
+    Vendor:          Intel
+    VRAM:            18307 MB
+    App VRAM Budget: 17539 MB
+    Driver:          32.0.101.8860
+    Unified Memory Architecture
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56500
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.009451 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.340 seconds
+Domain Reload Profiling: 5108ms
+	BeginReloadAssembly (334ms)
+		CreateAndSetChildDomain (14ms)
+	RebuildCommonClasses (20ms)
+	RebuildNativeTypeToScriptingClass (40ms)
+	initialDomainReloadingComplete (207ms)
+	LoadAllAssembliesAndSetupDomain (1163ms)
+		LoadAssemblies (313ms)
+		TypeCache.Refresh (722ms)
+			TypeCache.ScanAssembly (672ms)
+		AnalyzeDomain (2ms)
+	FinalizeReload (3344ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (6ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (400ms)
+			ProcessInitializeOnLoadAttributes (662ms)
+			ProcessInitializeOnLoadMethodAttributes (1421ms)
+			EditorAssembliesLoaded (3ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9UNN-XCQ3-T684-C3HG-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 18968558432090-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 65 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.collab-proxy@2.13.6 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.1.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.28 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4)
+    com.unity.inputsystem@1.20.1 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.inputsystem@2436e68c60c4)
+    com.unity.pipeline@1.0.1 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.pipeline@c0af79690db1)
+    com.unity.splines@2.9.1 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.splines@edbe9aefec91)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.settings-manager@2.1.1 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.settings-manager@0b8638c5ce86)
+    com.unity.searcher@4.9.5 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+  Built-in packages:
+    com.unity.render-pipelines.high-definition@17.6.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.render-pipelines.high-definition@49ad9dd6ab9a)
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.render-pipelines.universal@ffe395a3a1d1)
+    com.unity.ugui@2.6.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.ugui@eb824e41fbc7)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.xr)
+    com.unity.cinemachine@6.6.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.cinemachine@ea71a007529e)
+    com.unity.test-framework@1.8.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.test-framework@ee3fe9477490)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.render-pipelines.core@13460d8ea9e5)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.shadergraph@8b7e693cdbfe)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.visualeffectgraph@17.6.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.visualeffectgraph@e067986e4788)
+    com.unity.render-pipelines.high-definition-config@17.6.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.render-pipelines.high-definition-config@399121e4b3f1)
+    com.unity.mathematics@1.4.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.collections@4920e8897b5a)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\PackageCache\com.unity.test-framework.performance@e8b39e3ef3d9)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.11 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/User/Desktop/downTown/unity_hdrp_test
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 30s
+[771/989    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[985/989    4s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\_UltraRealism\Editor\HDRP_TestSetupAndCapture.cs(125,21): warning CS0618: 'HDAdditionalLightData.intensity' is obsolete: 'This property has been deprecated. Use Light.intensity instead. #from(2023.3)'
+
+Assets\_UltraRealism\Editor\HDRP_TestSetupAndCapture.cs(130,21): warning CS0618: 'HDAdditionalLightData.intensity' is obsolete: 'This property has been deprecated. Use Light.intensity instead. #from(2023.3)'
+
+Assets\_UltraRealism\Editor\HDRP_TestSetupAndCapture.cs(135,21): warning CS0618: 'HDAdditionalLightData.intensity' is obsolete: 'This property has been deprecated. Use Light.intensity instead. #from(2023.3)'
+
+Assets\_UltraRealism\Editor\HDRP_TestSetupAndCapture.cs(140,21): warning CS0618: 'HDAdditionalLightData.intensity' is obsolete: 'This property has been deprecated. Use Light.intensity instead. #from(2023.3)'
+[BUSY       6s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+[BUSY      16s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+[986/989   25s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 146 defines and 376 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor
+[987/989    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[988/989    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (30.81 seconds), 5 items updated, 989 evaluated
+Assets\_UltraRealism\Editor\HDRP_TestSetupAndCapture.cs(125,21): warning CS0618: 'HDAdditionalLightData.intensity' is obsolete: 'This property has been deprecated. Use Light.intensity instead. #from(2023.3)'
+Assets\_UltraRealism\Editor\HDRP_TestSetupAndCapture.cs(130,21): warning CS0618: 'HDAdditionalLightData.intensity' is obsolete: 'This property has been deprecated. Use Light.intensity instead. #from(2023.3)'
+Assets\_UltraRealism\Editor\HDRP_TestSetupAndCapture.cs(135,21): warning CS0618: 'HDAdditionalLightData.intensity' is obsolete: 'This property has been deprecated. Use Light.intensity instead. #from(2023.3)'
+Assets\_UltraRealism\Editor\HDRP_TestSetupAndCapture.cs(140,21): warning CS0618: 'HDAdditionalLightData.intensity' is obsolete: 'This property has been deprecated. Use Light.intensity instead. #from(2023.3)'
+AssetDatabase: script compilation time: 32.947404s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 7.57 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+Start HTTP server: port:7801
+Refreshing native plugins compatible for Editor in 7.86 ms, found 3 plugins.
+Pipeline: Descriptor written to C:\Users\User\Desktop\downTown\unity_hdrp_test\Library\Pipeline\.unity-pipeline-port
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  5.395 seconds
+Domain Reload Profiling: 10857ms
+	BeginReloadAssembly (1195ms)
+		DisableScriptedObjects (82ms)
+		CreateAndSetChildDomain (266ms)
+	RebuildCommonClasses (43ms)
+	RebuildNativeTypeToScriptingClass (75ms)
+	initialDomainReloadingComplete (295ms)
+	LoadAllAssembliesAndSetupDomain (3849ms)
+		LoadAssemblies (2076ms)
+		TypeCache.Refresh (1230ms)
+			TypeCache.ScanAssembly (1177ms)
+		AnalyzeDomain (259ms)
+			BuildScriptInfoCaches (232ms)
+			ResolveRequiredComponents (22ms)
+	FinalizeReload (5400ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (379ms)
+			ProcessInitializeOnLoadAttributes (1683ms)
+			ProcessInitializeOnLoadMethodAttributes (406ms)
+			AfterProcessingInitializeOnLoad (36ms)
+			EditorAssembliesLoaded (6ms)
+		AwakeInstancesAfterBackupRestoration (138ms)
+Starting new worker id: 0 with log in C:/Users/User/Desktop/downTown/unity_hdrp_test/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: a77930059aef00b4797112dce165c840 - Path: Assets/_UltraRealism/Captures/FrameA_HDRP.png' with importer (TextureImporter)
+Imported 'GUID: a77930059aef00b4797112dce165c840' -> (Import Result ID: 'b812a95c26f29c28cf42f91946950cc9') in 0.182 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=90329121462bf27f413aa0fc5b286fd9 DependenciesID=6954ee6c347827f57d0eda2ccfd1fafb StaticDependenciesID=c5a35c016d30c2998ba6bc93b622646a 
+Importing 'GUID: 8cf12944b9422424aa1bd85d0954e500 - Path: Assets/_UltraRealism/Captures/FrameB_HDRP.png' with importer (TextureImporter)
+Imported 'GUID: 8cf12944b9422424aa1bd85d0954e500' -> (Import Result ID: '30d5d1cc123f5596bafb6bb44d07f9d9') in 0.106 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cc498c804cce3dcd9d3e5635e370485b DependenciesID=8f3dea3d2b418dd6fd7ae7182b11104d StaticDependenciesID=4db675999e72807e00b5a632269c3c09 
+Refreshing native plugins compatible for Editor in 5.58 ms, found 3 plugins.
+
+Asset Pipeline Refresh (id=3e4eeec9bfe78994e807fa9b213fec36): Total: 49.014 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=2 (actual=2, local cache=0, cache server=0)
+		Asset DB Process Time: managed=21 ms, native=8662 ms
+		Asset DB Callback time: managed=978 ms, native=147 ms
+		Scripting: domain reloads=1, domain reload time=5792 ms, compile time=32960 ms, other=451 ms
+		Project Asset Count: scripts=1692, non-scripts=4542
+		Asset File Changes: new=0, changed=3, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 122.509ms
+	ApplyChangesToAssetFolders: 3.155ms
+	Scan: 714.855ms
+	Collect global state as custom dependencies: 78.942ms
+	OnSourceAssetsModified: 2.905ms
+	CategorizeScriptCompilationAssets: 187.954ms
+	ProcessAssetsWithTransientArtifactChanges: 266.419ms
+	CategorizeAssets: 571.306ms
+	CompileScripts: 32959.903ms
+	ImportOutOfDateAssets: 6084.462ms (5439.057ms without children)
+		ImportManagerImport: 295.810ms (5.076ms without children)
+			UpdateCategorizedAssets: 0.135ms
+		ReloadNativeAssets: 0.189ms
+		UnloadImportedAssets: 5.483ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 3.129ms
+		ImportSchedulerStart: 340.739ms
+	PostProcessAllAssets: 985.532ms
+		VCAutoAddAssetPostprocess 4.673ms
+		XRBuildSystem.XRAssetImported 4.608ms
+		PostProcessCallbackCreateDeferredMaterials 0.158ms
+		SpeedTreeImporter.PostprocessAllAssets 0.115ms
+		ShaderAssetModifiedCallback 0.070ms
+		AssemblyValidation.PostprocessAllAssets 0.053ms
+		MonoPostProcessAllAssets: 972.140ms
+			AssetPostprocessor.OnPostprocessAllAssets 464.056ms
+			HDRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 224.496ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 84.199ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 36.121ms
+			SyncVS.PostprocessSyncProject 26.870ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 8.225ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 6.076ms
+			VFXGraphPreprocessor.OnPostprocessAllAssets 5.219ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 4.785ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 4.749ms
+			AssetChangedListener.OnPostprocessAllAssets 4.163ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 3.896ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 3.666ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 3.313ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 3.034ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 2.934ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 2.730ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 2.347ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.818ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 1.690ms
+			CinemachineSettings.OnPostprocessAllAssets 1.572ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 1.492ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 1.376ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.314ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 1.190ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.142ms
+			AssetEvents.OnPostprocessAllAssets 1.105ms
+			DomainReloadProcessor.OnPostprocessAllAssets 1.068ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 1.046ms
+			AssetReloadNotifier.OnPostprocessAllAssets 1.004ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.978ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.846ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.568ms
+			PostProcessor.OnPostprocessAllAssets 0.558ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.520ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.392ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.384ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.365ms
+	PostAssetChangesProfiler: 23.212ms
+	UnloadStreamsBegin: 5.257ms
+	PersistCurrentRevisions: 1.673ms
+	GenerateScriptTypeHashes: 12.735ms
+	GenerateScriptTypeSerializationHashes: 19.285ms
+	Untracked: 6988.203ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
+Scanning for USB devices : 2.435ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-unity
+GetVirtualKey: Could not map char: [ (91) to any virtual key
+GetVirtualKey: Could not map char: ] (93) to any virtual key
+Unloading 178 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7151 unused Assets / (19.4 MB). Loaded Objects now: 8449.
+Memory consumption went from 0.58 GB to 0.56 GB.
+Total: 30.628800 ms (FindLiveObjects: 1.691400 ms CreateObjectMapping: 1.056900 ms MarkObjects: 16.466000 ms  DeleteObjects: 10.606200 ms)
+
+GetVirtualKey: Could not map char: [ (91) to any virtual key
+GetVirtualKey: Could not map char: ] (93) to any virtual key
+Opening scene 'Assets/_Project/Scenes/Main_Redesign.unity'
+Unloading 9 Unused Serialized files (Serialized files now loaded: 0)
+Worker ready: AssetImportWorkerHW0 0
+d3d12: upload buffer was too small for the requested resource! Size: 16777216. Requested: 63383184.
+Problem detected while opening the Scene file: 'Assets/_Project/Scenes/Main_Redesign.unity'.
+Check the following logs for more details.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.SceneManagement.EditorSceneManager:OpenScene (string,UnityEditor.SceneManagement.OpenSceneMode)
+UltraRealism.Editor.HDRP_TestSetupAndCapture:RunBatch () (at Assets/_UltraRealism/Editor/HDRP_TestSetupAndCapture.cs:38)
+
+[Assets/_UltraRealism/Editor/HDRP_TestSetupAndCapture.cs line 38]
+
+Prefab instance problem. Missing Prefab Asset: 'Environment_Motel (Missing Prefab with guid: 8f07db2ab3dc04f478190d7f590a4d38)'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.SceneManagement.EditorSceneManager:OpenScene (string,UnityEditor.SceneManagement.OpenSceneMode)
+UltraRealism.Editor.HDRP_TestSetupAndCapture:RunBatch () (at Assets/_UltraRealism/Editor/HDRP_TestSetupAndCapture.cs:38)
+
+[Assets/_UltraRealism/Editor/HDRP_TestSetupAndCapture.cs line 38]
+
+Loaded scene 'Assets/_Project/Scenes/Main_Redesign.unity'
+	Deserialize:            173.311 ms
+	Integration:            9436.935 ms
+	Integration of assets:  1.931 ms
+	Thread Wait Time:       -0.021 ms
+	Total Operation Time:   9612.154 ms
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-9UNN-XCQ3-T684-C3HG-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 18968558432090-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Unloading 380 unused Assets / (1.0 MB). Loaded Objects now: 16125.
+Memory consumption went from 1.32 GB to 1.32 GB.
+Total: 21.456100 ms (FindLiveObjects: 1.559200 ms CreateObjectMapping: 0.467800 ms MarkObjects: 17.912100 ms  DeleteObjects: 0.565200 ms)
+
+Importing 'GUID: 773bc50ec2e6eff40ada17aac20ac64f - Path: Assets/_UltraRealism/Materials/HDRP_WetAsphaltTest.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 773bc50ec2e6eff40ada17aac20ac64f' -> (Import Result ID: '2bf555bcc596d16e95d229306edc98ad') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=3ab08b060dce0497faa015ea5634fe82 DependenciesID=669f3cb84d0e7fe6d53ed89e3084d70d StaticDependenciesID=fa66f8d5a88d4b7870078216018edfda 
+Refreshing native plugins compatible for Editor in 7.73 ms, found 3 plugins.
+
+Asset Pipeline Refresh (id=ed0854ff152d7f849b8508f792a54c6c): Total: 0.448 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=336 ms
+		Asset DB Callback time: managed=93 ms, native=17 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1692, non-scripts=4542
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 4
+	ApplyChangesToAssetFolders: 0.324ms
+	Scan: 60.125ms
+	Collect global state as custom dependencies: 1.827ms
+	OnSourceAssetsModified: 1.595ms
+	ProcessAssetsWithTransientArtifactChanges: 0.184ms
+	CategorizeAssets: 232.516ms
+	ImportOutOfDateAssets: 10.398ms (0.666ms without children)
+		ImportManagerImport: 6.182ms (1.713ms without children)
+		ReloadNativeAssets: 0.857ms
+		UnloadImportedAssets: 0.401ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.663ms
+		ImportSchedulerStart: 0.606ms
+	PostProcessAllAssets: 100.803ms
+		XRBuildSystem.XRAssetImported 8.856ms
+		MonoPostProcessAllAssets: 91.596ms
+			AssetPostprocessor.OnPostprocessAllAssets 10.098ms
+			SyncVS.PostprocessSyncProject 3.290ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.649ms
+			AssetChangedListener.OnPostprocessAllAssets 0.509ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.366ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.138ms
+			HDRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.132ms
+	PostAssetChangesProfiler: 8.390ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.525ms
+	UnloadStreamsBegin: 2.438ms
+	PersistCurrentRevisions: 0.702ms
+	UnloadStreamsEnd: 0.082ms
+	Untracked: 16.278ms
+
+Importing 'GUID: b6dfc5afc5d991040b27006d367e0c24 - Path: Assets/_UltraRealism/Materials/HDRP_TerrainTest.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b6dfc5afc5d991040b27006d367e0c24' -> (Import Result ID: '7a60a140c12cca8fada169cc59e4b263') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=dde6188b5d41ac85b5f77ea7c1376cf1 DependenciesID=b246ae9a09996a0157b8de5d74f52797 StaticDependenciesID=9356b0236130c1bd644478a4407ca2ea 
+Refreshing native plugins compatible for Editor in 8.27 ms, found 3 plugins.
+Asset Pipeline Refresh (id=0c8532d31a1abbd4388f75b0639caf94): Total: 0.247 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3965c0d5fdb2e6a44a109c7af255cfe8 - Path: Assets/_UltraRealism/Volumes/HDRP_TestVolume.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 3965c0d5fdb2e6a44a109c7af255cfe8' -> (Import Result ID: '344c7626eff142c30e49c2e7d9f5c598') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=7505abaa7f856afc77f0d67a9a0e24fb DependenciesID=a894360b4a6e9eb2cd271f9e77e22715 StaticDependenciesID=c7ca2288a3673954c28be97e4354e7f7 
+Refreshing native plugins compatible for Editor in 4.25 ms, found 3 plugins.
+Asset Pipeline Refresh (id=66ca9fb41010f8c4bbc1e7388d747bf7): Total: 0.219 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 00000000000000006100000000000000 - Path: ProjectSettings/GraphicsSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000006100000000000000' -> (Import Result ID: '6ede670a6b41ba81cc83a23e6c818c2f') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=a2dcdb8bc9503711bc0f2e2d72cfd36c DependenciesID=0d5a11d011e6c841701b38ee6ed4a7e3 StaticDependenciesID=66db8b80c5f701e64f79d37379d49411 
+Importing 'GUID: b6dfc5afc5d991040b27006d367e0c24 - Path: Assets/_UltraRealism/Materials/HDRP_TerrainTest.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b6dfc5afc5d991040b27006d367e0c24' -> (Import Result ID: '417f944a908b831f20a98647f66110d5') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=dde6188b5d41ac85b5f77ea7c1376cf1 DependenciesID=28f0665b5b974d824000b63217821731 StaticDependenciesID=f64bc6f9c069fea17eab34bb1df82924 
+Importing 'GUID: 773bc50ec2e6eff40ada17aac20ac64f - Path: Assets/_UltraRealism/Materials/HDRP_WetAsphaltTest.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 773bc50ec2e6eff40ada17aac20ac64f' -> (Import Result ID: '7f85b2c6714d48492d4951b94f2132f8') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=3ab08b060dce0497faa015ea5634fe82 DependenciesID=21d7218b773050fad3ae762615ab21ec StaticDependenciesID=ef70fb6ec05d0c25fdf1069e6ac72847 
+Importing 'GUID: 3965c0d5fdb2e6a44a109c7af255cfe8 - Path: Assets/_UltraRealism/Volumes/HDRP_TestVolume.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 3965c0d5fdb2e6a44a109c7af255cfe8' -> (Import Result ID: 'ccc824252bd0854ab2e55730f5b93203') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=7505abaa7f856afc77f0d67a9a0e24fb DependenciesID=6f3fc8e632f7114b8753c03c2489891e StaticDependenciesID=d411639e6de2c7a6a6e0185fa14fb2a7 
+Refreshing native plugins compatible for Editor in 4.11 ms, found 3 plugins.
+Asset Pipeline Refresh (id=32c50a7fa9404994195ac572ee58d329): Total: 0.272 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 8c23149fd5850604ba5b3f0ee7d1d2e2 - Path: Assets/_Project/Scenes/Main_Redesign.unity' with importer (DefaultImporter)
+Imported 'GUID: 8c23149fd5850604ba5b3f0ee7d1d2e2' -> (Import Result ID: 'e23f4de3e6c9649ab547b08e6c431b65') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=a6cb809b78d06f83e7637f5506a7cd2c DependenciesID=3f5a2486cbd246ba5705a9debd1adb63 StaticDependenciesID=ce42c72c5505404a4d5fd43f469124f2 
+Refreshing native plugins compatible for Editor in 5.60 ms, found 3 plugins.
+Asset Pipeline Refresh (id=0009e2cc9cf931a42a556919dbeeb6d5): Total: 0.065 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[HDRP_TEST_RESULT] ConvertedMats=0, avgMs=3408.57 (0.3 FPS), drawCalls=0, setPass=0, tris=0, gfxMemMB=3199.1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UltraRealism.Editor.HDRP_TestSetupAndCapture:RunBatch () (at Assets/_UltraRealism/Editor/HDRP_TestSetupAndCapture.cs:220)
+
+(Filename: Assets/_UltraRealism/Editor/HDRP_TestSetupAndCapture.cs Line: 220)
+
+Batchmode quit successfully invoked - shutting down!
+Pipeline Server stopped
+Importing 'GUID: 5209452cec152274eb769353c22b7a35 - Path: Assets/_UltraRealism/Materials/Mat_NeonTubeRed.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 5209452cec152274eb769353c22b7a35' -> (Import Result ID: '87eef2ed3a992fa66fff9670460cc024') in 0.189 seconds [static dependencies only]. Details - ImportResultOutputID=331c713639826a2dacc44968b4416a61 DependenciesID=86fba349ade54af909eab31f557709e1 StaticDependenciesID=6cb9c27f8e4967209e7e25164b4537c7 
+Importing 'GUID: b6dfc5afc5d991040b27006d367e0c24 - Path: Assets/_UltraRealism/Materials/HDRP_TerrainTest.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b6dfc5afc5d991040b27006d367e0c24' -> (Import Result ID: '417f944a908b831f20a98647f66110d5') in 0.197 seconds [static dependencies only]. Details - ImportResultOutputID=dde6188b5d41ac85b5f77ea7c1376cf1 DependenciesID=28f0665b5b974d824000b63217821731 StaticDependenciesID=f64bc6f9c069fea17eab34bb1df82924 
+Refreshing native plugins compatible for Editor in 15.28 ms, found 3 plugins.
+
+Asset Pipeline Refresh (id=2c4a200b64f623f41939699cfa8d6a62): Total: 0.514 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=2 (actual=2, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=479 ms
+		Asset DB Callback time: managed=13 ms, native=19 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1692, non-scripts=4542
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.312ms
+	Scan: 50.358ms
+	Collect global state as custom dependencies: 1.254ms
+	ProcessAssetsWithTransientArtifactChanges: 0.363ms
+	CategorizeAssets: 6.332ms
+	ImportOutOfDateAssets: 403.159ms (0.826ms without children)
+		ImportManagerImport: 396.406ms (3.401ms without children)
+			UpdateCategorizedAssets: 0.115ms
+		ReloadNativeAssets: 1.587ms
+		UnloadImportedAssets: 1.105ms
+		ReloadImportedAssets: 0.377ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.314ms
+		ImportSchedulerStart: 0.889ms
+	PostProcessAllAssets: 16.705ms
+		XRBuildSystem.XRAssetImported 2.045ms
+		MonoPostProcessAllAssets: 13.828ms
+			SyncVS.PostprocessSyncProject 7.370ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.406ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.273ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.273ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.248ms
+			AssetChangedListener.OnPostprocessAllAssets 0.089ms
+			PostProcessor.OnPostprocessAllAssets 0.069ms
+	PostAssetChangesProfiler: 16.827ms
+	GatherAllCurrentPrimaryImportResultRevisions: 1.643ms
+	UnloadStreamsBegin: 6.258ms
+	PersistCurrentRevisions: 0.883ms
+	UnloadStreamsEnd: 0.217ms
+	Untracked: 9.406ms
+
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-User-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-User channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

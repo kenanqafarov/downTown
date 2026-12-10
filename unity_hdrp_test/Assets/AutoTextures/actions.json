@@ -1,0 +1,746 @@
+[
+  {
+    "mat": "Assets/Models/Materials/3Dsoul_eliska.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/3Dsoul_eliska_albedo.png",
+    "normal": "Assets/AutoTextures/3Dsoul_eliska_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Aluminium Black.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Aluminium_Black_albedo.png",
+    "normal": "Assets/AutoTextures/Aluminium_Black_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Aluminium Clean_0.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Aluminium_Clean_0_albedo.png",
+    "normal": "Assets/AutoTextures/Aluminium_Clean_0_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/AM124_039_v3_02.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/AM124_039_v3_02_albedo.png",
+    "normal": "Assets/AutoTextures/AM124_039_v3_02_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/AM124_039_v3_03.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/AM124_039_v3_03_albedo.png",
+    "normal": "Assets/AutoTextures/AM124_039_v3_03_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/AM124_039_v3_04.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/AM124_039_v3_04_albedo.png",
+    "normal": "Assets/AutoTextures/AM124_039_v3_04_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/AM124_039_v3_05.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/AM124_039_v3_05_albedo.png",
+    "normal": "Assets/AutoTextures/AM124_039_v3_05_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/AM124_045_v3_02.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/AM124_045_v3_02_albedo.png",
+    "normal": "Assets/AutoTextures/AM124_045_v3_02_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/AM124_045_v3_03.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/AM124_045_v3_03_albedo.png",
+    "normal": "Assets/AutoTextures/AM124_045_v3_03_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/AM124_045_v3_04.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/AM124_045_v3_04_albedo.png",
+    "normal": "Assets/AutoTextures/AM124_045_v3_04_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/AM124_045_v3_05.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/AM124_045_v3_05_albedo.png",
+    "normal": "Assets/AutoTextures/AM124_045_v3_05_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/AM124_126_v3_01.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/AM124_126_v3_01_albedo.png",
+    "normal": "Assets/AutoTextures/AM124_126_v3_01_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Aman_Beard.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Aman_Beard_albedo.png",
+    "normal": "Assets/AutoTextures/Aman_Beard_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Aman_Beard1.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Aman_Beard1_albedo.png",
+    "normal": "Assets/AutoTextures/Aman_Beard1_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Aman_Beard2.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Aman_Beard2_albedo.png",
+    "normal": "Assets/AutoTextures/Aman_Beard2_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Aman_Body.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Aman_Body_albedo.png",
+    "normal": "Assets/AutoTextures/Aman_Body_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Aman_Hair.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Aman_Hair_albedo.png",
+    "normal": "Assets/AutoTextures/Aman_Hair_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/baghal.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/baghal_albedo.png",
+    "normal": "Assets/AutoTextures/baghal_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/BEJ.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/BEJ_albedo.png",
+    "normal": "Assets/AutoTextures/BEJ_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/BLACK CABLE.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/BLACK_CABLE_albedo.png",
+    "normal": "Assets/AutoTextures/BLACK_CABLE_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Black Dirty.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Black_Dirty_albedo.png",
+    "normal": "Assets/AutoTextures/Black_Dirty_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/black old metal.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/black_old_metal_albedo.png",
+    "normal": "Assets/AutoTextures/black_old_metal_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/BLACK PLASTIC.001.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/BLACK_PLASTIC_001_albedo.png",
+    "normal": "Assets/AutoTextures/BLACK_PLASTIC_001_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/black.001.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/black_001_albedo.png",
+    "normal": "Assets/AutoTextures/black_001_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/black.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/black_albedo.png",
+    "normal": "Assets/AutoTextures/black_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/BLUE CASE plastic.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/BLUE_CASE_plastic_albedo.png",
+    "normal": "Assets/AutoTextures/BLUE_CASE_plastic_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Blue.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Blue_albedo.png",
+    "normal": "Assets/AutoTextures/Blue_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Brahea_moorei_heath_02.001.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Brahea_moorei_heath_02_001_albedo.png",
+    "normal": "Assets/AutoTextures/Brahea_moorei_heath_02_001_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Brahea_moorei_heath_02.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Brahea_moorei_heath_02_albedo.png",
+    "normal": "Assets/AutoTextures/Brahea_moorei_heath_02_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Brushed Metal Alloy.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Brushed_Metal_Alloy_albedo.png",
+    "normal": "Assets/AutoTextures/Brushed_Metal_Alloy_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Car chrome.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Car_chrome_albedo.png",
+    "normal": "Assets/AutoTextures/Car_chrome_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Carpaint Simple Silver.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Carpaint_Simple_Silver_albedo.png",
+    "normal": "Assets/AutoTextures/Carpaint_Simple_Silver_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/carpaint.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/carpaint_albedo.png",
+    "normal": "Assets/AutoTextures/carpaint_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Chair metall.001.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Chair_metall_001_albedo.png",
+    "normal": "Assets/AutoTextures/Chair_metall_001_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Chair metall.002.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Chair_metall_002_albedo.png",
+    "normal": "Assets/AutoTextures/Chair_metall_002_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Chair metall.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Chair_metall_albedo.png",
+    "normal": "Assets/AutoTextures/Chair_metall_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Chair Rubber.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Chair_Rubber_albedo.png",
+    "normal": "Assets/AutoTextures/Chair_Rubber_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/chrom.002.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/chrom_002_albedo.png",
+    "normal": "Assets/AutoTextures/chrom_002_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Chrome Clean.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Chrome_Clean_albedo.png",
+    "normal": "Assets/AutoTextures/Chrome_Clean_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/chrome.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/chrome_albedo.png",
+    "normal": "Assets/AutoTextures/chrome_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/chrome_GL 2.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/chrome_GL_2_albedo.png",
+    "normal": "Assets/AutoTextures/chrome_GL_2_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/chrome_GL LOGO.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/chrome_GL_LOGO_albedo.png",
+    "normal": "Assets/AutoTextures/chrome_GL_LOGO_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/chrome_GL.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/chrome_GL_albedo.png",
+    "normal": "Assets/AutoTextures/chrome_GL_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Cross Brushed Metal.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Cross_Brushed_Metal_albedo.png",
+    "normal": "Assets/AutoTextures/Cross_Brushed_Metal_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/DDS.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/DDS_albedo.png",
+    "normal": "Assets/AutoTextures/DDS_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/FabricFauxLeather010_2K.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/FabricFauxLeather010_2K_albedo.png",
+    "normal": "Assets/AutoTextures/FabricFauxLeather010_2K_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Flakes Blue.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Flakes_Blue_albedo.png",
+    "normal": "Assets/AutoTextures/Flakes_Blue_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/ForestFoliageMat.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/ForestFoliageMat_albedo.png",
+    "normal": "Assets/AutoTextures/ForestFoliageMat_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/ForestTrunkMat.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/ForestTrunkMat_albedo.png",
+    "normal": "Assets/AutoTextures/ForestTrunkMat_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Glass Amber.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Glass_Amber_albedo.png",
+    "normal": "Assets/AutoTextures/Glass_Amber_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Glass Clear.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Glass_Clear_albedo.png",
+    "normal": "Assets/AutoTextures/Glass_Clear_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Glass Milky.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Glass_Milky_albedo.png",
+    "normal": "Assets/AutoTextures/Glass_Milky_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Glass Thin_LIGHT.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Glass_Thin_LIGHT_albedo.png",
+    "normal": "Assets/AutoTextures/Glass_Thin_LIGHT_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/glass.001.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/glass_001_albedo.png",
+    "normal": "Assets/AutoTextures/glass_001_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/glass.002.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/glass_002_albedo.png",
+    "normal": "Assets/AutoTextures/glass_002_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/GLASS_LIGHT_RED1.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/GLASS_LIGHT_RED1_albedo.png",
+    "normal": "Assets/AutoTextures/GLASS_LIGHT_RED1_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/glass_transparent_gride_1.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/glass_transparent_gride_1_albedo.png",
+    "normal": "Assets/AutoTextures/glass_transparent_gride_1_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Gold.002.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Gold_002_albedo.png",
+    "normal": "Assets/AutoTextures/Gold_002_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Gray white plastic.001.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Gray_white_plastic_001_albedo.png",
+    "normal": "Assets/AutoTextures/Gray_white_plastic_001_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/inox.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/inox_albedo.png",
+    "normal": "Assets/AutoTextures/inox_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/IronFenceMat.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/IronFenceMat_albedo.png",
+    "normal": "Assets/AutoTextures/IronFenceMat_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Leaves_1.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Leaves_1_albedo.png",
+    "normal": "Assets/AutoTextures/Leaves_1_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/light.002.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/light_002_albedo.png",
+    "normal": "Assets/AutoTextures/light_002_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/light.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/light_albedo.png",
+    "normal": "Assets/AutoTextures/light_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Linen Turquoise.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Linen_Turquoise_albedo.png",
+    "normal": "Assets/AutoTextures/Linen_Turquoise_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Livistona rotundifolia_Leaf.001.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Livistona_rotundifolia_Leaf_001_albedo.png",
+    "normal": "Assets/AutoTextures/Livistona_rotundifolia_Leaf_001_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Livistona rotundifolia_Leaf.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Livistona_rotundifolia_Leaf_albedo.png",
+    "normal": "Assets/AutoTextures/Livistona_rotundifolia_Leaf_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Mad_Car_Glass_Orange_01.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Mad_Car_Glass_Orange_01_albedo.png",
+    "normal": "Assets/AutoTextures/Mad_Car_Glass_Orange_01_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Mad_Car_Glass_Red_01.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Mad_Car_Glass_Red_01_albedo.png",
+    "normal": "Assets/AutoTextures/Mad_Car_Glass_Red_01_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Material.002.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Material_002_albedo.png",
+    "normal": "Assets/AutoTextures/Material_002_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Material.003.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Material_003_albedo.png",
+    "normal": "Assets/AutoTextures/Material_003_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Material.007.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Material_007_albedo.png",
+    "normal": "Assets/AutoTextures/Material_007_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Material.008.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Material_008_albedo.png",
+    "normal": "Assets/AutoTextures/Material_008_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Material.009.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Material_009_albedo.png",
+    "normal": "Assets/AutoTextures/Material_009_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Material.010.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Material_010_albedo.png",
+    "normal": "Assets/AutoTextures/Material_010_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Material.011.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Material_011_albedo.png",
+    "normal": "Assets/AutoTextures/Material_011_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Material.013.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Material_013_albedo.png",
+    "normal": "Assets/AutoTextures/Material_013_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Material.014.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Material_014_albedo.png",
+    "normal": "Assets/AutoTextures/Material_014_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Material.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Material_albedo.png",
+    "normal": "Assets/AutoTextures/Material_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/MB_chrome.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/MB_chrome_albedo.png",
+    "normal": "Assets/AutoTextures/MB_chrome_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/MB_dark.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/MB_dark_albedo.png",
+    "normal": "Assets/AutoTextures/MB_dark_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/MB_tire_white.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/MB_tire_white_albedo.png",
+    "normal": "Assets/AutoTextures/MB_tire_white_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Metal.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Metal_albedo.png",
+    "normal": "Assets/AutoTextures/Metal_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Metal_Steel_Universal_01_4k.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Metal_Steel_Universal_01_4k_albedo.png",
+    "normal": "Assets/AutoTextures/Metal_Steel_Universal_01_4k_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/orange glass.001.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/orange_glass_001_albedo.png",
+    "normal": "Assets/AutoTextures/orange_glass_001_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/orange glass.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/orange_glass_albedo.png",
+    "normal": "Assets/AutoTextures/orange_glass_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/plastic.001.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/plastic_001_albedo.png",
+    "normal": "Assets/AutoTextures/plastic_001_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Plastic_Grainy_01_2k.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Plastic_Grainy_01_2k_albedo.png",
+    "normal": "Assets/AutoTextures/Plastic_Grainy_01_2k_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Poliigon_ConcreteWall_9446_2K.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Poliigon_ConcreteWall_9446_2K_albedo.png",
+    "normal": "Assets/AutoTextures/Poliigon_ConcreteWall_9446_2K_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Poliigon_ConcreteWallGrunge_9997_2K.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Poliigon_ConcreteWallGrunge_9997_2K_albedo.png",
+    "normal": "Assets/AutoTextures/Poliigon_ConcreteWallGrunge_9997_2K_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Poliigon_WoodDeckRoughsawn_9582_2K.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Poliigon_WoodDeckRoughsawn_9582_2K_albedo.png",
+    "normal": "Assets/AutoTextures/Poliigon_WoodDeckRoughsawn_9582_2K_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Poliigon_WoodFacadeWorn_9160_2K.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Poliigon_WoodFacadeWorn_9160_2K_albedo.png",
+    "normal": "Assets/AutoTextures/Poliigon_WoodFacadeWorn_9160_2K_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/PVC Beige.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/PVC_Beige_albedo.png",
+    "normal": "Assets/AutoTextures/PVC_Beige_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/RED.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/RED_albedo.png",
+    "normal": "Assets/AutoTextures/RED_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/red_glass.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/red_glass_albedo.png",
+    "normal": "Assets/AutoTextures/red_glass_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Rough white metal.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Rough_white_metal_albedo.png",
+    "normal": "Assets/AutoTextures/Rough_white_metal_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Ruffled Fan Palm_Leaf.002.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Ruffled_Fan_Palm_Leaf_002_albedo.png",
+    "normal": "Assets/AutoTextures/Ruffled_Fan_Palm_Leaf_002_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Ruffled Fan Palm_Leaf.003.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Ruffled_Fan_Palm_Leaf_003_albedo.png",
+    "normal": "Assets/AutoTextures/Ruffled_Fan_Palm_Leaf_003_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Ruffled Fan Palm_Leaf.004.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Ruffled_Fan_Palm_Leaf_004_albedo.png",
+    "normal": "Assets/AutoTextures/Ruffled_Fan_Palm_Leaf_004_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Ruffled Fan Palm_Leaf.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Ruffled_Fan_Palm_Leaf_albedo.png",
+    "normal": "Assets/AutoTextures/Ruffled_Fan_Palm_Leaf_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Ruffled Fan Palm_term01.001.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Ruffled_Fan_Palm_term01_001_albedo.png",
+    "normal": "Assets/AutoTextures/Ruffled_Fan_Palm_term01_001_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Ruffled Fan Palm_term01.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Ruffled_Fan_Palm_term01_albedo.png",
+    "normal": "Assets/AutoTextures/Ruffled_Fan_Palm_term01_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Ruffled Fan Palm_term02.001.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Ruffled_Fan_Palm_term02_001_albedo.png",
+    "normal": "Assets/AutoTextures/Ruffled_Fan_Palm_term02_001_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Ruffled Fan Palm_term02.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Ruffled_Fan_Palm_term02_albedo.png",
+    "normal": "Assets/AutoTextures/Ruffled_Fan_Palm_term02_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Ruffled Fan Palm_term03.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Ruffled_Fan_Palm_term03_albedo.png",
+    "normal": "Assets/AutoTextures/Ruffled_Fan_Palm_term03_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/SCREEN.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/SCREEN_albedo.png",
+    "normal": "Assets/AutoTextures/SCREEN_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Silver.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Silver_albedo.png",
+    "normal": "Assets/AutoTextures/Silver_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Soldier_Vanguard_VisorMat.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Soldier_Vanguard_VisorMat_albedo.png",
+    "normal": "Assets/AutoTextures/Soldier_Vanguard_VisorMat_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Soldier_VanguardBodyMat.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Soldier_VanguardBodyMat_albedo.png",
+    "normal": "Assets/AutoTextures/Soldier_VanguardBodyMat_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Tree_branches.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Tree_branches_albedo.png",
+    "normal": "Assets/AutoTextures/Tree_branches_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Tree_fir_needles.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Tree_fir_needles_albedo.png",
+    "normal": "Assets/AutoTextures/Tree_fir_needles_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Tree_fir_needles2.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Tree_fir_needles2_albedo.png",
+    "normal": "Assets/AutoTextures/Tree_fir_needles2_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/Tree_ground.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/Tree_ground_albedo.png",
+    "normal": "Assets/AutoTextures/Tree_ground_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/TS_INS_Fragrant_Dracaena_Leaf_01.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/TS_INS_Fragrant_Dracaena_Leaf_01_albedo.png",
+    "normal": "Assets/AutoTextures/TS_INS_Fragrant_Dracaena_Leaf_01_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/TS_INS_Fragrant_Dracaena_Planter_02.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/TS_INS_Fragrant_Dracaena_Planter_02_albedo.png",
+    "normal": "Assets/AutoTextures/TS_INS_Fragrant_Dracaena_Planter_02_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/TS_INS_Fragrant_Dracaena_Planter_Inside.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/TS_INS_Fragrant_Dracaena_Planter_Inside_albedo.png",
+    "normal": "Assets/AutoTextures/TS_INS_Fragrant_Dracaena_Planter_Inside_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/TS_INS_Fragrant_Dracaena_Planter_Soil_02.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/TS_INS_Fragrant_Dracaena_Planter_Soil_02_albedo.png",
+    "normal": "Assets/AutoTextures/TS_INS_Fragrant_Dracaena_Planter_Soil_02_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/TS_INS_Fragrant_Dracaena_Planter_Soil_Element_02.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/TS_INS_Fragrant_Dracaena_Planter_Soil_Element_02_albedo.png",
+    "normal": "Assets/AutoTextures/TS_INS_Fragrant_Dracaena_Planter_Soil_Element_02_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/TS_INS_Fragrant_Dracaena_Stem_01.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/TS_INS_Fragrant_Dracaena_Stem_01_albedo.png",
+    "normal": "Assets/AutoTextures/TS_INS_Fragrant_Dracaena_Stem_01_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/TS_INS_Fragrant_Dracaena_Trunk_01.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/TS_INS_Fragrant_Dracaena_Trunk_01_albedo.png",
+    "normal": "Assets/AutoTextures/TS_INS_Fragrant_Dracaena_Trunk_01_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/white interior ceiling.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/white_interior_ceiling_albedo.png",
+    "normal": "Assets/AutoTextures/white_interior_ceiling_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/White Logo.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/White_Logo_albedo.png",
+    "normal": "Assets/AutoTextures/White_Logo_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/white.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/white_albedo.png",
+    "normal": "Assets/AutoTextures/white_normal.png"
+  },
+  {
+    "mat": "Assets/Models/Materials/WoodPaintedPeelingStage1_2K.mat",
+    "mode": "generated",
+    "albedo": "Assets/AutoTextures/WoodPaintedPeelingStage1_2K_albedo.png",
+    "normal": "Assets/AutoTextures/WoodPaintedPeelingStage1_2K_normal.png"
+  }
+]

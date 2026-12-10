@@ -1,0 +1,32 @@
+# Project State — Distopia Games (Survival-Horror Redesign)
+
+- **Current Phase**: Road & Surface Revision — Complete (Steps A–E verified)
+- **Unity Version**: `6000.6.7f1`
+- **Active Pipeline**: URP `17.6.0` (SRP Batcher ON, GPU Instancing ON, 60 FPS target)
+- **Active Scene**: `Assets/_Project/Scenes/Main_Redesign.unity`
+- **Completed in Step B (`RoadRevisionBuilder.cs`)**:
+  - Carved `6.5 m` driveable main dirt road + `0.75 m` soft shoulders (`8 m` corridor, min radius `>= 147 m`, max slope `<= 5%`), raised center crown (`+0.08 m`), and `0.5 m` deep drainage ditches on both sides.
+  - Added `3` passing bays (`12×9 m` at `x = -110, 40, 125`), `3.75 m` side forest track with turnout (`z = -80`), `35×15 m` Motel gravel parking lot (`5` additional angled car placeholders + existing vintage cars), and `2` wooden creek bridges (`7.2 m` and `5.6 m` wide).
+  - Cleared trees `3.5–4 m` back from road/track edges (`723` trees remaining) and re-baked `MainNavMesh.asset` (`4092` vertices).
+- **Completed in Step C**:
+  - Generated & imported 6 seamless 1024px PBR texture sets (24 PNGs: `packed_dirt_gravel`, `snow_fresh`, `snow_compacted_dirty`, `mud_frozen`, `ice_puddle`, `road_rut_blend`) with mipmaps, BC7/BC5-compatible HQ compression, and URP Lit materials (`Assets/_Project/Materials/PBR_*.mat`).
+  - Configured 5 `TerrainLayer`s (`TL_*.terrainlayer`) on `WorldTerrainData.asset` with matte snow (`0.08–0.24` smoothness) and painted two parallel wheel ruts + macro noise across the main road, side track, and motel parking.
+  - Placed 12 glossy `IcePuddle_*` decals (`Smoothness = 0.88`) on the road/parking and added `SnowWindDust` wind-blown snow particle layer.
+- **Completed in Step D**:
+  - Created 5 `PhysicsMaterial`s (`PM_SnowFresh`, `PM_SnowPacked`, `PM_Ice`, `PM_DirtMud`, `PM_Gravel`) in `Assets/_Project/Physics/` and `Assets/_Project/Settings/SurfaceProfile.asset`.
+  - Built `SurfaceDetector.cs` + `SurfaceProfileSO.cs` and attached to `Player`: surface-matched procedural footsteps, `-15%` fresh snow / `-30%` deep drift speed slowdown, and ice slip.
+  - Built `VintageCarController.cs` (`1500 kg`, 4 `WheelCollider`s with per-surface `WheelFrictionCurve`, snow understeer, lazy throttle, rut guidance, dual SpotLight headlights, `F` enter/exit, `L` lights) on `VintageTestCar` + `InteractableCarProp.cs` (`E` toggle) on `6` parked cars.
+- **Completed in Step E (Lighting & Validation)**:
+  - Adjusted `RenderSettings.ambientIntensity = 0.52f`, fixed `ColorAdjustments.postExposure = 0.15f`, tuned Neon/Porch lights for snow contrast, and added `MotelReflectionProbe` (`48×18×36 m`).
+  - Tuned culling (`farClipPlane = 95`, `treeBillboardDistance = 35`, `shadowDistance = 55`, `lodBias = 0.85`).
+  - Validated: min road width `10.00 m` (`>= 6.5 m`, `0/57` failures), `NavMesh` `36/38` walkable, `VintageTestCar` drive test `x = -135.0 -> 115.3` (`0` stuck steps), FPS: Road `183`, Forest `170`, Motel `204`.
+  - Placeholders needing real art: `ParkedCar_Placeholder_1..5`, `VintageTestCar` primitive body/wheels.
+- **Files Created/Changed (Step B, C, D & E)**:
+  - `Assets/_Project/Scripts/Editor/RoadRevisionBuilder.cs`
+  - `Assets/_Project/Scripts/Surface/SurfaceProfileSO.cs`, `Assets/_Project/Scripts/Surface/SurfaceDetector.cs`
+  - `Assets/_Project/Scripts/Vehicles/VintageCarController.cs`, `Assets/_Project/Scripts/Vehicles/InteractableCarProp.cs`
+  - `Assets/_Project/Physics/PM_*.physicMaterial` (5 files), `Assets/_Project/Settings/SurfaceProfile.asset`
+  - `Assets/_Project/Textures/Generated/*.png` (24 files), `Assets/_Project/Materials/PBR_*.mat`
+  - `Assets/_Project/Settings/TerrainLayers/TL_*.terrainlayer` (5 files), `WorldTerrainData.asset`, `MainNavMesh.asset`
+  - `Assets/_Project/Scenes/Main_Redesign.unity`
+- **Next Step**: Ready for user playtest in `Main_Redesign.unity` (`F` to drive `VintageTestCar`, `L` headlights, `E` on parked cars).

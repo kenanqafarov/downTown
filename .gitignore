@@ -4,3 +4,21 @@ dist/
 *.local
 .env
 coverage/
+
+# Unity
+unity/Library/
+unity/Temp/
+unity/Logs/
+unity/Obj/
+unity/UserSettings/
+unity/Builds/
+unity_hdrp_test/Library/
+unity_hdrp_test/Temp/
+unity_hdrp_test/Logs/
+unity_hdrp_test/Obj/
+unity_hdrp_test/UserSettings/
+unity_hdrp_test/Builds/
+*.csproj
+*.sln
+*.userprefs
+

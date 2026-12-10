@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f59d51e6496374d468467102c40cab9c, type: 3}
+  m_Name: SurvivalSettings
+  m_EditorClassIdentifier: Assembly-CSharp::DistopiaGames.Stillness.Core.SurvivalSettingsSO
+  walkSpeed: 3.8
+  sprintSpeed: 6.5
+  crouchSpeed: 2.1
+  deepSnowMultiplier: 0.72
+  iceSlideDamping: 1.6
+  normalAcceleration: 14
+  normalDeceleration: 11
+  maxBodyTemp: 37
+  minBodyTemp: 32
+  coldDrainPerSec: 0.06
+  shelterWarmPerSec: 0.25
+  shiverThresholdTemp: 35
+  interactDistance: 2.6
+  holdDistance: 1.8
+  holdSpringForce: 28
+  maxCarryWeightKg: 25
+  patrolSpeed: 2
+  chaseSpeed: 4.6
+  visionRangeFog: 22
+  visionAngleDeg: 85
+  hearingRange: 16
+  loseTrackTime: 8
